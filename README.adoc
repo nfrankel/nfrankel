@@ -12,7 +12,7 @@ endif::[]
 
 [NOTE]
 ====
-image:https://img.shields.io/badge/last_updated-2026.11.29-blue[]
+image:https://img.shields.io/badge/last_updated-2026.11.30-blue[]
  This profile is automatically generated.
 
 If you're interested in knowing more, please check https://github.com/nfrankel/nfrankel-update/[the code^].
@@ -22,6 +22,13 @@ Nicolas Fränkel is a technologist focusing on cloud-native technologies, DevOps
 
 
 ## ✍️ Most recent blog posts
+
+
+
+Trading maintenance branches for build complexity (2026-11-29)::
+I spent the first 17 years of my career as a consultant, going from project to project. As a Developer Advocate, I worked on products but wasn&#8217;t closely involved in releases. In mid-2025, I started to work on a product as an engineer. I created a plugin for the product and became its main developer/release manager/product owner.   Like many engineers with their first product experience, I made a lot of mistakes. I probably am still doing a lot. However, I learned some lessons.[...]
++
+https://blog.frankel.ch/trading-maintenance-branches-build-complexity/[Read further^]
 
 
 
@@ -36,13 +43,6 @@ Porto TechHub 2026 (2026-11-15)::
 My conference participation has dropped sharply since I left DevRel for a regular office engineering job. In 2023, I was proud to have had 70 talks; I&#8217;ll finish this year with 4, including one online and one quickie. It has one beneficial side effect, though. Because I go to so few, I take the time to attend. Last Tuesday, I was lucky to attend and talk at the Porto TechHub conference, for the 4th year.        Here are the talks I attended and their respective summary.[...]
 +
 https://blog.frankel.ch/porto-techhub-2026/[Read further^]
-
-
-
-Skills across coding assistants (2026-11-08)::
-I love Claude Code, but I use it so much that I regularly exhaust my weekly quota before the week ends. When that happens, I usually switch to other free-tier CLIs, e.g., Google Antigravity, GitHub Copilot, and, just last week, Mistral&#8217;s Vibe. I really wanted to try Vibe to evaluate the feasibility of moving away from Claude Code in favor of a more sovereign solution.   Vibe only offers a single model by default, Mistral Medium 3.5.[...]
-+
-https://blog.frankel.ch/skills-across-coding-assistants/[Read further^]
 
 
 
