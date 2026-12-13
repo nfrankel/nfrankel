@@ -12,7 +12,7 @@ endif::[]
 
 [NOTE]
 ====
-image:https://img.shields.io/badge/last_updated-2026.12.12-blue[]
+image:https://img.shields.io/badge/last_updated-2026.12.13-blue[]
  This profile is automatically generated.
 
 If you're interested in knowing more, please check https://github.com/nfrankel/nfrankel-update/[the code^].
@@ -22,6 +22,13 @@ Nicolas Fränkel is a technologist focusing on cloud-native technologies, DevOps
 
 
 ## ✍️ Most recent blog posts
+
+
+
+My AI-guardrails for JVM projects (2026-12-13)::
+I got a lot of feedback on reviewing AI-generated code. In particular, readers asked what I meant by the guardrails I set to keep AI from going wild. In this post, I&#8217;ll describe what I do on JVM projects.   Note that all of these guardrails are a good addition to AI-free projects too.[...]
++
+https://blog.frankel.ch/ai-guardrails-jvm-projects/[Read further^]
 
 
 
@@ -36,13 +43,6 @@ Trading maintenance branches for build complexity (2026-11-29)::
 I spent the first 17 years of my career as a consultant, going from project to project. As a Developer Advocate, I worked on products but wasn&#8217;t closely involved in releases. In mid-2025, I started to work on a product as an engineer. I created a plugin for the product and became its main developer/release manager/product owner.   Like many engineers with their first product experience, I made a lot of mistakes. I probably am still doing a lot. However, I learned some lessons.[...]
 +
 https://blog.frankel.ch/trading-maintenance-branches-build-complexity/[Read further^]
-
-
-
-On reviewing AI-generated code (2026-11-22)::
-I see a lot of posts from developers who insist on reviewing every single line of code that AI agents write. I understand the approach, because that&#8217;s what we, including me, have been doing for years. However, it doesn&#8217;t scale and most developers admit it.   I don&#8217;t think it&#8217;s the right answer to AI-generated code. An agent produces code much faster than anybody can read it. Human review doesn&#8217;t get better when there is more to read, quite the opposite.[...]
-+
-https://blog.frankel.ch/reviewing-ai-generated-code/[Read further^]
 
 
 
