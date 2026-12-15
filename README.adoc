@@ -12,7 +12,7 @@ endif::[]
 
 [NOTE]
 ====
-image:https://img.shields.io/badge/last_updated-2026.12.13-blue[]
+image:https://img.shields.io/badge/last_updated-2026.12.15-blue[]
  This profile is automatically generated.
 
 If you're interested in knowing more, please check https://github.com/nfrankel/nfrankel-update/[the code^].
@@ -52,4 +52,4 @@ https://blog.frankel.ch/trading-maintenance-branches-build-complexity/[Read furt
 
 ## 🎥 Latest video recording
 
-image::https://img.youtube.com/vi/mCg4xdDUsw8/sddefault.jpg[Latest video recording,800,link=https://www.youtube.com/watch?v=mCg4xdDUsw8,title="Practical introduction to OpenTelemetry tracing"]
+image::https://img.youtube.com/vi/mCg4xdDUsw8/sddefault.jpg[Latest video recording,800,link=https://www.youtube.com/watch?v=mCg4xdDUsw8,title="Practical introduction to OpenTelemetry tracing | Nicolas Fränkel | Quarkus Club"]
