@@ -12,7 +12,7 @@ endif::[]
 
 [NOTE]
 ====
-image:https://img.shields.io/badge/last_updated-2026.12.20-blue[]
+image:https://img.shields.io/badge/last_updated-2026.12.21-blue[]
  This profile is automatically generated.
 
 If you're interested in knowing more, please check https://github.com/nfrankel/nfrankel-update/[the code^].
@@ -22,6 +22,13 @@ Nicolas Fränkel is a technologist focusing on cloud-native technologies, DevOps
 
 
 ## ✍️ Most recent blog posts
+
+
+
+Property-based testing (vs. mutation testing) (2026-12-20)::
+I have been a huge proponent of mutation testing for more than a decade. Yet, I have recently been wondering whether property-based testing might be a complementary approach.   Mutation testing   I became interested in mutation testing because code coverage is easy to game, either on purpose or by mistake. Let me illustrate my point with two simple examples.   The first example is quite straightforward. You delegate your development to a junior developer, or an external contractor.[...]
++
+https://blog.frankel.ch/property-based-testing-vs-mutation-testing/[Read further^]
 
 
 
@@ -36,13 +43,6 @@ Mistral Vibe: my first steps (2026-12-06)::
 Last week, I used a free trial code from Mistral AI to finally test it for good. I have been advocating for European sovereignty ever since the US has shown itself to be completely unreliable. However, a couple of bindings still tie me; Claude Code was one of them.   I immediately downgraded my Claude subscription from Max to Pro: keeping the full Max would have tempted me back at every bump, but I still needed a fallback.   This post is the recollection of my first steps with Mistral Vibe.[...]
 +
 https://blog.frankel.ch/mistral-vibe-first-steps/[Read further^]
-
-
-
-Trading maintenance branches for build complexity (2026-11-29)::
-I spent the first 17 years of my career as a consultant, going from project to project. As a Developer Advocate, I worked on products but wasn&#8217;t closely involved in releases. In mid-2025, I started to work on a product as an engineer. I created a plugin for the product and became its main developer/release manager/product owner.   Like many engineers with their first product experience, I made a lot of mistakes. I probably am still doing a lot. However, I learned some lessons.[...]
-+
-https://blog.frankel.ch/trading-maintenance-branches-build-complexity/[Read further^]
 
 
 
